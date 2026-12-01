@@ -124,10 +124,10 @@ Sheets ou similar), a tabela abaixo:
 
 | Talhão | Espécie | Área (ha) | Produção (m³) |
 |:------:|---------|:---------:|:--------------:|
-| T1 | Eucalipto | 5,0 | 62,5 |
-| T2 | Eucalipto | 4,2 | 47,0 |
-| T3 | Pinus | 5,8 | 68,9 |
-| T4 | Pinus | 4,6 | 51,8 |
+| T1 | Eucalipto | 6,0 | 62,5 |
+| T2 | Eucalipto | 5,2 | 47,0 |
+| T3 | Pinus | 6,8 | 68,9 |
+| T4 | Pinus | 7,6 | 51,8 |
 
 A partir dessa tabela, o grupo deve:
 
